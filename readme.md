@@ -1,5 +1,11 @@
 # 🧠 J.A.R.V.I.S. (MARK-40) - Asistente IA Multimodal Cyberpunk
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB.svg?logo=python&logoColor=white)](https://python.org)
+[![UI: PyQt6](https://img.shields.io/badge/GUI-PyQt6-41CD52.svg?logo=qt&logoColor=white)](https://riverbankcomputing.com/software/pyqt/)
+[![Local LLM: Ollama & LM Studio](https://img.shields.io/badge/Local_LLM-Ollama_%7C_LM_Studio-000000.svg)](https://ollama.com)
+[![Voice: Whisper & Piper](https://img.shields.io/badge/Voice-Whisper.cpp_%7C_Piper-purple.svg)](https://github.com/rhasspy/piper)
+
 MARK-40 es un asistente virtual multimodal diseñado con una interfaz **Cyberpunk HUD**. Integra soporte para modelos locales (Ollama, LM Studio, Piper, Whisper.cpp) y modelos en la nube (Gemini, OpenRouter) para ofrecer capacidades avanzadas de visión, transcripción y síntesis de voz totalmente personalizables.
 
 ![HUD Interface](assets/main_interface.png)
@@ -47,8 +53,8 @@ Esta sección unifica la configuración de audio, transcripción local y síntes
 ### 🪟 Windows (Click & Play / Terminal)
 1. **Clona o descarga este repositorio e ingresa a la carpeta:**
    ```bash
-   git clone https://github.com/vmmm25/mk-40-mvp1.2.git
-   cd mk-40-mvp1.2
+   git clone https://github.com/NezerkC/mark-40-ai-assistant.git
+   cd mark-40-ai-assistant
    ```
 2. **Opciones de Instalación y Lanzamiento:**
    Al descargar o clonar el repositorio, notarás archivos ejecutables (`.exe`). Dependiendo de lo que busques, debes seleccionar el archivo correcto:
@@ -76,8 +82,8 @@ Esta sección unifica la configuración de audio, transcripción local y síntes
    ```
 2. **Clona el repositorio e ingresa a la carpeta:**
    ```bash
-   git clone https://github.com/vmmm25/mk-40-mvp1.2.git
-   cd mk-40-mvp1.2
+   git clone https://github.com/NezerkC/mark-40-ai-assistant.git
+   cd mark-40-ai-assistant
    ```
 3. **Asigna permisos de ejecución y lanza el launcher Bash:**
    ```bash

@@ -55,11 +55,11 @@ Revisar, corregir problemas críticos y mejorar el asistente virtual MARK XL (J.
 
 | Archivo | Descripción |
 |---|---|
-| [ui.py](file:///c:/Users/lolpl/Desktop/02_Proyectos_Dev/MARK-39_AI/update-mk40/ui.py) | Componentes principales de la UI, barra de herramientas de cerebros y pestañas de configuración. |
-| [main.py](file:///c:/Users/lolpl/Desktop/02_Proyectos_Dev/MARK-39_AI/update-mk40/main.py) | Punto de entrada del asistente, procesamiento y escalado de volumen de audio. |
-| [lmstudio_control.py](file:///c:/Users/lolpl/Desktop/02_Proyectos_Dev/MARK-39_AI/update-mk40/lmstudio_control.py) | Controlador asíncrono para la CLI oficial de LM Studio (`lms`). |
-| [readme.md](file:///c:/Users/lolpl/Desktop/02_Proyectos_Dev/MARK-39_AI/update-mk40/readme.md) | Documentación oficial del proyecto con la nueva guía visual y changelog. |
-| [MAINTENANCE_GUIDE.md](file:///c:/Users/lolpl/Desktop/02_Proyectos_Dev/MARK-39_AI/update-mk40/MAINTENANCE_GUIDE.md) | Guía de mantenimiento y reglas de desarrollo para colaboradores. |
+| [ui/main_window.py](ui/main_window.py) | Componentes principales de la UI, barra de herramientas de cerebros y pestañas de configuración. |
+| [main.py](main.py) | Punto de entrada del asistente, procesamiento y escalado de volumen de audio. |
+| [providers/lmstudio_control.py](providers/lmstudio_control.py) | Controlador asíncrono para la CLI oficial de LM Studio (`lms`). |
+| [readme.md](readme.md) | Documentación oficial del proyecto con la nueva guía visual y changelog. |
+| [MAINTENANCE_GUIDE.md](MAINTENANCE_GUIDE.md) | Guía de mantenimiento y reglas de desarrollo para colaboradores. |
 
 ---
 
